@@ -7,6 +7,12 @@
       "B13\\EvergreenErrors\\": "src/"
     }
   },
+  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=evergreen-errors",
+  "support": {
+    "docs": "https://github.com/b13/evergreen-errors#readme",
+    "issues": "https://github.com/b13/evergreen-errors/issues",
+    "source": "https://github.com/b13/evergreen-errors"
+  },
   "require": {
     "php": "^7.2 || ^8.0",
     "typo3/cms-core": "^9.5 || ^10.0 || ^11.0 || ^12.0 || ^13.0"
