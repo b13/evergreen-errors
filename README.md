@@ -17,12 +17,14 @@ Install the extension via composer:
 
     composer req b13/evergreen-errors
 
+Or install `evergreen_errors` from the TYPO3 Extension Repository (TER).
+
 Evergreen Errors supports TYPO3 v9.5 to v14.
 
 Then configure your TYPO3 installation to use the exception handler, by setting the
 `productionExceptionHandler` in one of these files:
 
-- TYPO3 v12 and higher: `config/system/additional.php`
+- TYPO3 v12 and higher: `config/system/additional.php` (without Composer: `typo3conf/system/additional.php`)
 - TYPO3 v11 and lower: `typo3conf/AdditionalConfiguration.php`
 
 ```
