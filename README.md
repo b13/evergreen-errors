@@ -17,11 +17,13 @@ Install the extension via composer:
 
     composer req b13/evergreen-errors
 
-Then configure your TYPO3 installation to use the exception handler, by setting the
-`productionExceptionHandler` in your `typo3conf/LocalConfiguration.php` or `typo3conf/AdditionalConfiguration.php`
-file.
+Evergreen Errors supports TYPO3 v9.5 to v14.
 
-Here is an example for your AdditionalConfiguration.php / additional.php file:
+Then configure your TYPO3 installation to use the exception handler, by setting the
+`productionExceptionHandler` in one of these files:
+
+- TYPO3 v12 and higher: `config/system/additional.php`
+- TYPO3 v11 and lower: `typo3conf/AdditionalConfiguration.php`
 
 ```
 $GLOBALS['TYPO3_CONF_VARS']['SYS']['productionExceptionHandler'] = \B13\EvergreenErrors\EvergreenExceptionHandler::class;
@@ -37,8 +39,12 @@ $GLOBALS['TYPO3_CONF_VARS']['SYS']['debugExceptionHandler'] = \B13\EvergreenErro
 
 The package is licensed under GPL v2+, same as the TYPO3 Core. For details see the LICENSE file in this repository.
 
-### Credits
+## Credits
 
-This package was created by [Benni Mack](https://github.com/bmack) in 2021 for [b13 GmbH](https://b13.com).
+Evergreen Errors was created by [Benni Mack](https://github.com/bmack) in 2021 and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=evergreen-errors), Stuttgart, Germany.
 
-[Find more TYPO3 packages we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure long-term performance, reliability, and results in all our code.
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=evergreen-errors)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
